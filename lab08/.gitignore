@@ -1,0 +1,9 @@
+klucz_prywatny.pem
+*_prywatny.pem
+*private*
+*priv.pem
+__pycache__/
+*.pyc
+venv/
+.venv/
+venv-rsa/
