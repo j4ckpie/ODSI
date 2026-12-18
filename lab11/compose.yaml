@@ -1,0 +1,8 @@
+services:
+  c:
+    image: ochrona-danych-lab11c:local
+    build: .
+    environment:
+      ASAN_OPTIONS: detect_leaks=0
+    volumes:
+      - ./kod:/praca

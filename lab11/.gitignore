@@ -1,0 +1,5 @@
+.env
+kod/*
+!kod/*.c
+!kod/*.sh
+!kod/Makefile
